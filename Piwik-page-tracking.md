@@ -1,6 +1,6 @@
 Following the pattern for starting a CALI Author lesson which is this:
 
-`https://www.cali.org/lesson/run/EVD04/528/jq
+`https://www.cali.org/lesson/run/EVD04/528/jq`
 
 we call Piwik whenever the lesson changes page by sending a URL in a similar form:
 
@@ -10,5 +10,5 @@ we call Piwik whenever the lesson changes page by sending a URL in a similar for
 
 using this code in the page changing logic:
 
-`_paq.push(['setDocumentTitle', ‘/lesson/run/‘+lessoncode+’/‘+lid+’/jq/page/’+page.name]);
-`_paq.push(['trackPageView']);
+`_paq.push(['setDocumentTitle', ‘/lesson/run/‘+lessoncode+’/‘+lid+’/jq/page/’+page.name]);`
+`_paq.push(['trackPageView']);`
