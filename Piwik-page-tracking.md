@@ -9,7 +9,9 @@ we call Piwik whenever the lesson changes page by sending a URL in a similar for
 
 using this code in the page changing logic:
 
-    _paq.push(['setDocumentTitle', ‘/lesson/run/‘+lessoncode+’/‘+lid+’/jq/page/’+page.name]);
-    _paq.push(['trackPageView']);
+    var piwikURL ='/lesson/run/'+ book.lesson +'/'+lid+'/jq/page/'+escape(page.name);
+    _paq.push(['setCustomUrl', piwikURL]);
+    _paq.push(['setDocumentTitle',  book.lesson + ' | ' + escape(page.name) ]);
+    _paq.push(['trackPageView']); 
 
 The /page is added as a convenient way to filter so `/jq/page/` would return only lesson page visits.
