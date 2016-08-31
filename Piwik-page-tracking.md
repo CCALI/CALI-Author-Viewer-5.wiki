@@ -11,3 +11,5 @@ using this code in the page changing logic:
 
     _paq.push(['setDocumentTitle', ‘/lesson/run/‘+lessoncode+’/‘+lid+’/jq/page/’+page.name]);
     _paq.push(['trackPageView']);
+
+The /page is added as a convenient way to filter so `/jq/page/` would return only lesson page visits.
